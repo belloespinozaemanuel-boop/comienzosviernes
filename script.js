@@ -1,6 +1,6 @@
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Capturar el formulario de inicio de sesión
+    
     const loginForm = document.getElementById('loginForm');
 
     if (loginForm) {
@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             console.log('Intento de sesión:', { email, password });
 
-            // Redirigir a la página de inicio/bienvenida
+            
             window.location.href = "inicio.html";
         });
     }
